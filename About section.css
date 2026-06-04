@@ -1,0 +1,19 @@
+body{
+    background: linear-gradient(brown, burlywood, peru,chocolate);
+    font-family: 'Roboto slab', serif;
+}
+.about{
+    background-color: rgba(red, green, blue, alpha);
+    border-radius: 15px;
+    margin-top: 50px;
+}
+.m-heading{
+    font-size: 2.5rem;
+    font-weight: 600;
+    padding: 10px 30px;
+    transition: all 0.3 ease;
+}
+ .btn btn-outline-warming{
+    background-color: lightblue;
+    transform: scale(1.05);
+ }
